@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Landing -->
+  <url>
+    <loc>https://wakalab.io/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wakalab.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wakalab.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wakalab.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wakalab.io/"/>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://wakalab.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wakalab.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wakalab.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wakalab.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wakalab.io/"/>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://wakalab.io/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wakalab.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wakalab.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wakalab.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wakalab.io/"/>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Pricing -->
+  <url>
+    <loc>https://wakalab.io/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wakalab.io/pricing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wakalab.io/en/pricing"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wakalab.io/ja/pricing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wakalab.io/pricing"/>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wakalab.io/en/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wakalab.io/pricing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wakalab.io/en/pricing"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wakalab.io/ja/pricing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wakalab.io/pricing"/>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wakalab.io/ja/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wakalab.io/pricing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wakalab.io/en/pricing"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wakalab.io/ja/pricing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wakalab.io/pricing"/>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Contact -->
+  <url>
+    <loc>https://wakalab.io/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wakalab.io/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wakalab.io/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wakalab.io/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wakalab.io/contact"/>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://wakalab.io/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wakalab.io/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wakalab.io/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wakalab.io/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wakalab.io/contact"/>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://wakalab.io/ja/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wakalab.io/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wakalab.io/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wakalab.io/ja/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wakalab.io/contact"/>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Login -->
+  <url>
+    <loc>https://wakalab.io/login</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+</urlset>

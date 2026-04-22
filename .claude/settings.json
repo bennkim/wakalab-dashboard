@@ -1,0 +1,51 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(npm run *)",
+      "Bash(npx tsc *)",
+      "Bash(python3 -m pytest *)",
+      "Bash(python3 -m py_compile *)",
+      "Bash(cd frontend && npm run build*)",
+      "Bash(cd */frontend && npm run build*)",
+      "Bash(grep *)",
+      "Bash(find *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(wc *)",
+      "Bash(sed *)",
+      "Bash(python3 -c *)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(git push --force *)",
+      "Bash(gcloud * --delete *)"
+    ]
+  },
+  "env": {
+    "CLAUDE_CODE_SUBAGENT_MODEL": "claude-sonnet-4-6"
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [{
+          "type": "command",
+          "command": "if echo \"$CLAUDE_FILE_PATH\" | grep -q '\\.py$'; then python3 -m py_compile \"$CLAUDE_FILE_PATH\" 2>&1 || true; fi",
+          "timeout": 5
+        }]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [{
+          "type": "command",
+          "command": "python3 -c 'import ast, pathlib; [ast.parse(p.read_text()) for p in pathlib.Path(\"core\").rglob(\"*.py\") if \"__pycache__\" not in str(p)]' 2>&1 && cd frontend && npm run build --silent 2>&1 | tail -1 || (echo 'BLOCKED: 검증 실패. 수정 필요.' >&2 && exit 2)",
+          "timeout": 30
+        }]
+      }
+    ]
+  },
+  "language": "Korean"
+}

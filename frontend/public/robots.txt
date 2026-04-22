@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /ctrl-8k3x7/
+Disallow: /dashboard
+Disallow: /checkout
+Disallow: /welcome-free-trial
+
+Sitemap: https://wakalab.io/sitemap.xml

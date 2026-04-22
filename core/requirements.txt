@@ -1,0 +1,9 @@
+# Core dependencies for WakaLab V2 Core package
+google-genai>=1.60.0
+google-api-core>=2.0.0
+pydantic>=2.0.0
+opencv-python-headless>=4.9.0
+numpy
+scenedetect[opencv]
+requests
+python-dotenv>=1.0.0

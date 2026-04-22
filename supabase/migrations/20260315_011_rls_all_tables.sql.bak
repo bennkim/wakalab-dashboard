@@ -1,0 +1,5 @@
+-- 011: Enable RLS on all tables (idempotent)
+DO $$ BEGIN
+  -- Already applied via Supabase dashboard. This migration is a no-op.
+  RAISE NOTICE 'RLS policies already exist, skipping';
+END $$;

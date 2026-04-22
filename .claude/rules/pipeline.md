@@ -1,0 +1,12 @@
+---
+paths:
+  - "core/pipeline/**"
+  - "core/schemas/**"
+---
+- 파이프라인 순서: P01→P02→P03→P04→P_HOOK→P10→P07→P_SCENE→P12→P13
+- Pydantic v2 스키마 사용
+- Gemini API 호출은 gemini_utils.py 통해서만
+- 새 Phase 추가 시 orchestrator.py에 등록 필수
+- 모든 Phase는 output_language 파라미터 지원
+- MAX_RETRIES = 5 (전 Phase 통일)
+- 스키마 타입 변경 시 grep 전수 검색 필수
